@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Inscrição SENAC</title>
+</head>
+<body>
+    <font color="#008000">
+    <h1 align="center">SENAC</h1></font>
+    <h2 align="center">Formulário de Pré-Matrícula</h2>
+    <hr style="border: none; height: 4px; background-color: #008000;" width="70%">
+            <div>       
+            <font color="#008000"><label for="dados"><b>Dados do Aluno</b></label>
+            </font>
+            <br>
+            <label id="nome">Nome Completo:</label>
+            <br>
+            <input type="text" for="name" required>
+        </div>
+        <br>
+        <div>
+            <label for="email">Email:</label>
+            <br>
+            <input type="email" required>
+        </div>
+        <br>
+        <div>
+            <label for="telefone">Telefone:</label>
+            <br>
+            <input type="number" placeholder="(xx) xxxxx-xxxx" required>
+        </div>
+        <br>
+        <div>
+            <label for="nascimento">Data de Nascimento:</label>
+            <br>
+            <input type="date">
+        </div>
+        <br>
+        <div>
+            <label for="cor favorita">Cor favorita</label>
+            <br>
+            <input type="color" name="cor_cracha" value="#000000">
+        </div>
+        <br>
+        <div>
+        <font color="#008000">
+        <label for="Curso">Curso</label></font>
+        <br>
+                <label for="Curso_Interesse"><b>Escolha o Curso:</b></label>
+                <br>
+                <input list="Curso_Interesse">
+                <datalist id="Curso_Interesse">
+                    <option value="Informática"></option>
+                    <option value="Engenharia"></option>
+                    <option value="Mecânica"></option>
+                    <option value="Desing"></option>
+                    <option value="Marketing"></option>
+                </datalist>
+        </div>
+        <br>
+        <div>
+            <label for="radio" name="periodo"><b>Período:</b></label>
+        </div>
+        <div>
+            <input type="radio" value="Manha" name="peridoo">
+            <label for="Manha">Manhã</label>
+        </div>
+        <div>
+            <input type="radio" value="Tarde" name="peridoo">
+            <label for="Tarde">Tarde</label>
+        </div>
+        <div>
+            <input type="radio" value="Noite" name="peridoo">
+            <label for="Noite">Noite</label>
+        </div>
+        <br>
+        <font color="#008000">
+        <div>
+                    <label for="conhecimento"><b>Conhecimento Prévio:</b></label>
+                </div></font>
+        <div>
+            <input type="checkbox" name="conhecimento[]">
+            <label for="conhecimento[]">HTML</label>
+        </div>
+        <div>
+            <input type="checkbox" name="conhecimento[]">
+            <label for="conhecimento[]">JavaScript</label>
+        </div>
+        <div>
+            <input type="checkbox" name="conhecimento[]">
+            <label for="conhecimento[]">Banco de Dados</label>
+        </div>
+        <div>
+            <input type="checkbox" name="conhecimento[]">
+            <label for="conhecimento[]">Nenhum Conhecimento</label>
+        </div>
+        <br>
+        <font color="#008000">
+        <div>
+            <label for="conhecimento"><b>Avaliação Inicial:</b></label>
+        </div></font>
+        <div>
+                <label for="nivel_conhecimento"><b>Nível de Conhecimento em Tecnologia:</b></label>
+                <br>
+                <input type="range" id="nivel_conhecimento" min="0" max="10" value="5">
+        </div>
+        <br>
+        <div>
+            <font color="#008000">
+            <label for="Documentos"><b>Documentos</b></label>
+        </div></font>
+        <div>
+            <label for="Documentos">Enviar Documentos</label>
+            <br>
+            <input type="file">
+        </div>
+        <br>
+        <div>
+            <font color="#008000">
+            <label for="Documentos"><b>Termos</b></label>
+        </div></font>
+        <div>
+            <input type="checkbox"><b>
+            <label for="aceito_termos">Li e Aceito os termos da matricula.</label></b>
+        </div>
+        <div align="center">
+            <button type="submit">Enviar Pré-Matrícula</button>
+            <button type="reset">Limpar</button>
+        </div>
+</body>
+</html>
